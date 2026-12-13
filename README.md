@@ -1,6 +1,6 @@
 # Sky Atlas
 
-Single-player airline management game for desktop and iPhone browsers. Current playtest: v0.3.1 (map, flight tracking and mobile usability).
+Single-player airline management game for desktop, iPad and iPhone browsers. Current playtest: v0.4 (responsive dashboards and initial advanced management). Responsive layout switches automatically at 700 and 1150 CSS pixels.
 
 [Play Sky Atlas](https://dutch2117-sys.github.io/sky-atlas/) (requires GitHub Pages deployment).
 
