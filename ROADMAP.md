@@ -11,3 +11,6 @@
 - 1.0: Mobile release and testing.
 
 Cross-cutting priorities: iPhone playtesting and simulation performance. Preserve light mobile UI, pixel aircraft art, fictional manufacturer naming, 15x game time and single-player progression. Timing and balancing remain provisional.
+
+## v0.4 routing and automation
+User requested multi-airport routes and low-input profit-maximizing routing via research and/or automation. Proposed design: retain simple round trips; add manual multi-stop circuits; research unlocks advanced optimization; automation tiers progressively handle departure timing, multi-stop circuits, destination sequencing, time-sensitive loads and dynamic fleet assignment. Optimize sustainable net profit per real-world hour considering demand, connections, return loads, range, repositioning, and later weather. Allow player-defined airport/region constraints and manual overrides. Exact tier allocation and research requirements are provisional.
