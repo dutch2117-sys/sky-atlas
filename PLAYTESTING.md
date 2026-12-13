@@ -18,3 +18,6 @@
 - Estimated flight profit breakdown: basic revenue/expenses in 0.2, directional and round-trip estimates in 0.2.1.
 - Real-world flight duration per 500 miles: addressed in 0.2.
 - Return-flight demand: addressed in 0.2.1, pending playtest validation.
+
+## Additional v0.3 feedback
+- User wants multi-airport aircraft routes and research or automation upgrades that optimize routing for maximum profitability with minimal input. Target v0.4; retain simple round trips. Suggested hybrid research/automation progression and profit-per-hour objective; exact implementation pending.
