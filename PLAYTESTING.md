@@ -1,6 +1,8 @@
 # Playtesting log
 
 ## Pending
+- v0.3: Test whether competitors draw down shared demand, route market share changes, new competitor routes appear, and existing saves remain intact.
+- v0.3.1: Prioritize save export/import, map improvements below, moving aircraft and app icon.
 - Improve continent/country outlines, particularly North America.
 - At continental scale show major airports only; reveal small airports in regional zoom and allow staying in regional view.
 - Correct LAX and MIA appearing offshore; verify other airport positions.
@@ -9,6 +11,8 @@
 - Test bidirectional demand, OMA–DSM and OMA–SUX profitability, automation and company finances in 0.2.1.
 
 ## Approved / addressed
+- v0.3: corrected new-flight travel duration to use aircraft speed; previous timing used range.
+- Keep round-trip routes; multi-stop and dynamic aircraft scheduling planned for v0.4.
 - Preserve aircraft pixel art and marketplace naming/information density.
 - Countdown in hours, minutes and seconds: addressed in 0.2.
 - Estimated flight profit breakdown: basic revenue/expenses in 0.2, directional and round-trip estimates in 0.2.1.
