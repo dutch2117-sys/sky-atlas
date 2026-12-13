@@ -1,6 +1,14 @@
 # Changelog
 
-## 0.3 — current playtest
+## 0.3.1 — current playtest
+- Replaced the generic map polygon with simplified geographic coastlines, country boundaries, Great Lakes and selected Midwest state lines. Shared projection for airport pins and land; all 30 airport coordinates tested inside drawn land.
+- Continental major-airport filtering, selectable regional views and persistent zoom preference; regional airport selector and optional competitor layer.
+- Moving player and competitor markers use simulated flight time and great-circle interpolation; tap for flight details and ETA. Route lines refresh with competitor growth.
+- Export/import versioned JSON save files; validation and replacement confirmation; import available from the welcome screen and Company.
+- Custom SVG and 180×180 PNG icon, manifest and network-first service worker for offline access after successful online load.
+- JavaScript syntax, simulated marker movement, map filtering, land checks, save round-trip validation and first-run import UI checked. Live iPhone/browser rendering, actual file picker/export, installed icon and offline behavior still require device testing. Map is schematic; no arbitrary pinch zoom or pan yet.
+
+## 0.3
 - Five simulated competing airlines with differentiated aircraft and business strategies.
 - Shared direct passenger/cargo demand, simulated departures and arrivals, operating expenses and revenue, budget-funded expansion.
 - Industry rankings, revenue market share, route competitor information and industry news.
