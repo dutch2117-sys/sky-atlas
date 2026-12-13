@@ -1,6 +1,12 @@
 # Changelog
 
-## 0.3.1 — current playtest
+## 0.4 — current initial playtest
+- Responsive layout: phone bottom nav; tablet top nav and two-column map/route views; desktop sidebar, expanded map and multi-column management cards.
+- Multi-airport circuits with 3–6 stops, manual flights and level-3 circuit automation; research unlocks level-4 circuit ordering and level-5 smart groups. Smart dispatch uses a current-demand profit-per-hour heuristic with one-leg lookahead, not a global fleet optimizer. Pause and remove assignments; preserve existing round trips and saves.
+- Basic loans, game-time interest and repayments, aircraft condition and service, station level upgrades with arrival fee and turnaround benefits, manufacturer purchase-count discounts.
+- Syntax, simulated circuit and smart dispatch, aircraft wear, station upgrades, loan repayment, save validation/migration (including an active flight) and five-tab mock rendering tested. Live browser/iPad/iPhone visual testing, full optimization accuracy and balance remain pending. Leasing, used aircraft, specialized facilities, retirement, full fleet optimization and acquisitions/alliances are still future work.
+
+## 0.3.1
 - Replaced the generic map polygon with simplified geographic coastlines, country boundaries, Great Lakes and selected Midwest state lines. Shared projection for airport pins and land; all 30 airport coordinates tested inside drawn land.
 - Continental major-airport filtering, selectable regional views and persistent zoom preference; regional airport selector and optional competitor layer.
 - Moving player and competitor markers use simulated flight time and great-circle interpolation; tap for flight details and ETA. Route lines refresh with competitor growth.
