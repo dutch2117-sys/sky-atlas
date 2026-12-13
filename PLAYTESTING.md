@@ -1,16 +1,20 @@
 # Playtesting log
 
+## v0.3.1 verification needed
+- Check new coastline outlines, major-airport overview, Iowa/Midwest view, LAX/MIA and other markers.
+- Watch player/rival flight markers and tap for details; toggle competitor visibility.
+- Export a save on computer, import on phone (replaces local save); check in-flight progress and finances.
+- Add/re-add home-screen shortcut to check icon, then test reopening offline after online load.
+- Map uses predefined regional views and simplified geography; arbitrary pan/pinch zoom is not implemented.
+
 ## Pending
 - v0.3: Test whether competitors draw down shared demand, route market share changes, new competitor routes appear, and existing saves remain intact.
 - v0.3.1: Prioritize save export/import, map improvements below, moving aircraft and app icon.
-- Improve continent/country outlines, particularly North America.
-- At continental scale show major airports only; reveal small airports in regional zoom and allow staying in regional view.
-- Correct LAX and MIA appearing offshore; verify other airport positions.
-- Add a flight-tracker map with aircraft visibly moving along routes.
 - Full itemized route expenses and long-term profit forecasts remain future refinements; estimated vs actual comparison is proposed.
 - Test bidirectional demand, OMA–DSM and OMA–SUX profitability, automation and company finances in 0.2.1.
 
 ## Approved / addressed
+- v0.3.1: improved schematic maps, major/regional airport visibility, all 30 airport markers tested on drawn land, moving aircraft, save transfers and offline app shell. Pending live device playtest.
 - v0.3: corrected new-flight travel duration to use aircraft speed; previous timing used range.
 - Keep round-trip routes; multi-stop and dynamic aircraft scheduling planned for v0.4.
 - Preserve aircraft pixel art and marketplace naming/information density.
