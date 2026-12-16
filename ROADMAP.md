@@ -6,8 +6,8 @@
 - 0.3: Five simulated competing airlines, shared demand, operating finances, strategic fleet and route expansion, rankings and news.
 - 0.3.1: Save export/import, improved schematic continent outlines and airport placement, continental/regional map views, moving player/rival aircraft, PNG home-screen icon and offline web-app shell.
 - 0.4: Initial release — desktop/iPad/phone responsive dashboards, round trips and multi-airport circuits, smart airport groups, route research and automation, basic loans, condition/service, station levels and manufacturer discounts.
-- 0.4.1: Current playtest — used dealer stock, leases, sales/returns, delivery timers, manufacturer delivery benefit, performance-based credit, term loans and estimated fleet equity; optional text-first airport network and flight list (retain aircraft sprites and map toggle).
-- 0.4.2: Specialized airport facilities and capacity, deeper maintenance, aging and retirement.
+- 0.4.1: Released — used dealer stock, leases, sales/returns, delivery timers, manufacturer delivery benefit, performance-based credit, term loans and estimated fleet equity; optional text-first airport network and flight list (retain aircraft sprites and map toggle).
+- 0.4.2: Current playtest — eight specialized airport facilities, five facility levels (station capped), six station capacities, endpoint flight-slot reservations, transfer storage, timed maintenance and 500-flight-hour overhauls, age/hour retirement and scrap/return, incremental Home dashboard with live rates and offline catch-up report. Industrial facilities and weather centers deferred until their supporting cargo/weather systems. Economy balancing and device testing pending.
 - 0.4.3: Fleet-wide assignment optimization, competitor acquisitions and alliances; actual competitor aircraft listings and exclusive manufacturer variants are still pending.
 - 0.5: Weather, economic events, research and reputation.
 - 0.6: Global expansion toward 500 real airports and 100 fictional aircraft models; expand map coverage.
