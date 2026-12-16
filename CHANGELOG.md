@@ -1,6 +1,12 @@
 # Changelog
 
-## 0.4 — current initial playtest
+## 0.4.1 — current playtest
+- New aircraft orders have delivery times; used dealer inventory refreshes every three game days. Used planes have age, prior hours and condition. Leases arrive immediately, with 10% upfront and 1% weekly rent. Overdue lease payments ground future departures until settled; assigned aircraft must be released before sale/return.
+- Owned aircraft resale values, prepaid orders, loan and lease balances, estimated company equity; performance-based credit and 30/60/120-day loans with daily payments. Manufacturer loyalty at 30 purchases speeds delivery by 25%. Existing loan and fleet data migrate.
+- Optional persistent text-first World view with airport lists, station development, demand and live active-flight countdowns; map remains available, aircraft sprites unchanged. Collection tracks acquired models since migration, including sold/returned models.
+- Simulated order arrival, used purchase, sale index remap, lease arrears and settlement, loan repayment, text/map UI, import/migration and delivery refresh tested. Actual live device/browser rendering and balance not verified. Used listings are generated dealer stock, not competitor disposals; exclusive manufacturer models, long-term retirement, and full balance sheet remain future work.
+
+## 0.4
 - Responsive layout: phone bottom nav; tablet top nav and two-column map/route views; desktop sidebar, expanded map and multi-column management cards.
 - Multi-airport circuits with 3–6 stops, manual flights and level-3 circuit automation; research unlocks level-4 circuit ordering and level-5 smart groups. Smart dispatch uses a current-demand profit-per-hour heuristic with one-leg lookahead, not a global fleet optimizer. Pause and remove assignments; preserve existing round trips and saves.
 - Basic loans, game-time interest and repayments, aircraft condition and service, station level upgrades with arrival fee and turnaround benefits, manufacturer purchase-count discounts.
