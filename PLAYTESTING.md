@@ -1,5 +1,10 @@
 # Playtesting log
 
+## v0.4.1 verification needed
+- Try new order and delivery timer, used dealer listing, lease payments/grounding and return, aircraft sale after removing assignment, loan draw and daily repayment, and equity estimates.
+- Compare Text view and Map view; check airport access, flight countdowns, demand and station upgrades on phone/iPad/desktop. Preserve aircraft artwork. User is considering text-first direction, not committed to map removal.
+- Test save import/export and migrated existing loan and fleet; check balancing across new/used/leased aircraft. Generated dealer inventory only; actual competitor disposals and exclusive manufacturer models pending.
+
 ## v0.4 verification needed
 - Compare wide desktop, iPad portrait/landscape and phone layouts; verify map, navigation, route builder and card readability.
 - Test 3–6 airport circuits, auto level 3, research, level 4 circuit optimization, level 5 smart groups and pause/remove behavior. Check whether routing maximizes sustainable net profit, not just the next flight.
