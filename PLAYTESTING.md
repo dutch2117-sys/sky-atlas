@@ -1,5 +1,10 @@
 # Playtesting log
 
+## v0.4.2 verification needed
+- Try Home dashboard, trailing hourly rates, offline catch-up and active flight progress; check six-tab layout on phone, tablet and desktop.
+- At an operational airport in either World view, inspect station capacity and facilities; try two aircraft sharing one airport, then upgrade. Check storage rejection, demand growth and fuel cost effects.
+- Test timed servicing, hangar benefit, automatic major overhaul, retirement and scrap/return; verify imported older aircraft and in-flight saves. Slot reservations are simplified and last the entire leg; tuning and real browser/device testing pending.
+
 ## v0.4.1 verification needed
 - Try new order and delivery timer, used dealer listing, lease payments/grounding and return, aircraft sale after removing assignment, loan draw and daily repayment, and equity estimates.
 - Compare Text view and Map view; check airport access, flight countdowns, demand and station upgrades on phone/iPad/desktop. Preserve aircraft artwork. User is considering text-first direction, not committed to map removal.
