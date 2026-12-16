@@ -1,6 +1,13 @@
 # Changelog
 
-## 0.4.1 — current playtest
+## 0.4.2 — current playtest
+- Six station levels determine concurrent player flight slots, per-leg handling and transfer storage. Flights reserve slots at both endpoints for the whole leg; idle automated assignments ordered by least recent departure to reduce starvation. Public waiting demand remains shared, separate from player transfer storage.
+- Eight specialized facilities: passenger terminal, cargo warehouse, medical center, cold storage, express center, premium lounge, maintenance hangar, fuel depot. Five levels capped by station level; demand, handling, fuel and service effects implemented. Industrial terminal and weather center deferred.
+- Timed routine service and major overhaul every 500 flight hours; automation schedules service, hangar discounts and reduced downtime. Aircraft age/hour limits require retirement on the ground; assignments pause, owned planes scrap at 8% of list price, leased aircraft return normally. Old saves initialize their next overhaul from current hours.
+- New Home tab opens by default: trailing revenue/profit per real hour, active flight progress with existing pixel sprites, deliveries, milestones and offline catch-up report after gaps of at least five real minutes. Map remains optional.
+- Tested syntax, airport slot contention and fairness, terminal storage, fuel discount, transfer overflow, timed service and overhaul, retirement/index remapping, six-tab mock rendering, operational and locked airports in text view, map view, save migration and zero-aircraft validation. Live device rendering, long offline simulation, balance and full fleet routing optimization remain pending.
+
+## 0.4.1
 - New aircraft orders have delivery times; used dealer inventory refreshes every three game days. Used planes have age, prior hours and condition. Leases arrive immediately, with 10% upfront and 1% weekly rent. Overdue lease payments ground future departures until settled; assigned aircraft must be released before sale/return.
 - Owned aircraft resale values, prepaid orders, loan and lease balances, estimated company equity; performance-based credit and 30/60/120-day loans with daily payments. Manufacturer loyalty at 30 purchases speeds delivery by 25%. Existing loan and fleet data migrate.
 - Optional persistent text-first World view with airport lists, station development, demand and live active-flight countdowns; map remains available, aircraft sprites unchanged. Collection tracks acquired models since migration, including sold/returned models.
